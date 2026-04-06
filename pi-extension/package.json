@@ -1,0 +1,16 @@
+{
+  "name": "pi-obsidian-extension",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Pi extension for Obsidian vault awareness via WebSocket bridge",
+  "dependencies": {
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "@types/ws": "^8.5.0",
+    "@types/node": "^22.0.0"
+  },
+  "pi": {
+    "extensions": ["./src/index.ts"]
+  }
+}

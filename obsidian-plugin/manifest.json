@@ -1,0 +1,9 @@
+{
+  "id": "obsidian-pi",
+  "name": "Obsidian Pi Bridge",
+  "version": "0.1.0",
+  "minAppVersion": "1.8.0",
+  "description": "Native chat sidebar for pi with full vault awareness via WebSocket bridge.",
+  "author": "Cory",
+  "isDesktopOnly": true
+}

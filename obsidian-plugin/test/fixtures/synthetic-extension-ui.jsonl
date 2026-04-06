@@ -1,0 +1,9 @@
+{"type":"extension_ui_request","id":"ui-001","method":"confirm","title":"Dangerous Command","message":"Allow rm -rf /?","timeout":10000}
+{"type":"extension_ui_request","id":"ui-002","method":"select","title":"Pick an option","options":["Option A","Option B","Option C"]}
+{"type":"extension_ui_request","id":"ui-003","method":"input","title":"Enter a value","placeholder":"type something..."}
+{"type":"extension_ui_request","id":"ui-004","method":"editor","title":"Edit text","prefill":"Line 1\nLine 2\nLine 3"}
+{"type":"extension_ui_request","id":"ui-005","method":"notify","message":"Command blocked by user","notifyType":"warning"}
+{"type":"extension_ui_request","id":"ui-006","method":"setStatus","statusKey":"my-ext","statusText":"Processing..."}
+{"type":"extension_ui_request","id":"ui-007","method":"setWidget","widgetKey":"my-ext","widgetLines":["--- Widget ---","Line 1","Line 2"],"widgetPlacement":"aboveEditor"}
+{"type":"extension_ui_request","id":"ui-008","method":"setTitle","title":"pi - my project"}
+{"type":"extension_ui_request","id":"ui-009","method":"set_editor_text","text":"prefilled text"}
